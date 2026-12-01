@@ -1,6 +1,5 @@
-## Hi there 👋
-Im Luis, an aspiring software developer with expereince in C++ and JavaScript! 
-Currently enrolled in Queens College working on myself for a better future. :D
+## Hi,
+I’m Luis, a computer science student at Queens College interested in web development and music technology. My projects include a MIDI Performance Analyzer built with Python, FastAPI, React, and TypeScript.
 <!--
 **LuisL901/LuisL901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
